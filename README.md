@@ -32,9 +32,6 @@
 
 </div>
 
-- 에브리타임 핫게시판 · 메인 게시
-- 공개 2시간 만에 트래픽 30GB → WebP 전환으로 이미지 용량 95% 감소
-
 <br/>
 
 ## 실사용 데이터
@@ -42,34 +39,6 @@
 **Vercel Web Analytics**로 측정했습니다 (09.16 오후 6시 ~ 09.17).
 
 <img src="docs/analytics/visitors.webp" alt="Vercel Analytics: 방문자 506, 페이지뷰 791" />
-
-- 시간당 최대 약 70명 (09.16 오후 6시)
-
-<details>
-<summary><b>전체 방문자 약 2,000명은 어떻게 추정했나요?</b></summary>
-<br/>
-
-Analytics 적용(09.16 오후 6시) 이전 구간은 트래픽 전송량으로 환산했습니다.
-
-1. Analytics를 켠 뒤: 전송량 약 0.82GB, 방문자 506명 → **1명당 약 1.6MB**
-2. Analytics를 켜기 전 첫날 낮: 전송량 약 5.1GB → 같은 비율이면 **약 2,000~3,200명**
-3. 하한값인 **약 2,000명 이상**으로 표기 (이미지 최적화 전 구간은 제외)
-
-<img src="docs/analytics/transfer-after.webp" alt="Vercel 트래픽 전송량 그래프 (09.16~17)" />
-
-</details>
-
-<br/>
-
-## 트러블슈팅: 공개 2시간 만에 트래픽 30GB
-
-| | 문제 | 해결 |
-| --- | --- | --- |
-| **원인** | 배경 · 지도 · 마스코트 이미지를 PNG 원본 그대로 배포 | 모든 이미지를 **WebP로 변환** |
-| **이미지 용량** | 71.8MB | **3.7MB** (약 95% 감소) |
-| **시간당 전송량** | 최대 약 15GB | 수백 MB 수준 |
-
-<img src="docs/analytics/transfer-burst.webp" alt="공개 직후 시간당 전송량이 15GB까지 치솟은 그래프" />
 
 <br/>
 
@@ -119,15 +88,7 @@ Analytics 적용(09.16 오후 6시) 이전 구간은 트래픽 전송량으로 �
 | **Frontend** | React 19 · TypeScript · Vite |
 | **지도 · 위치** | 직접 만든 벡터 캠퍼스 지도 · Geolocation API · 카카오맵 링크 |
 | **배포** | Vercel (GitHub 연동 자동 배포) |
-| **측정** | Vercel Web Analytics (커스텀 이벤트 8종) · Speed Insights |
-
-<details>
-<summary><b>추적한 커스텀 이벤트</b></summary>
-<br/>
-
-`booth_view` · `search_result_click` · `nearby_booth_click` · `location_use` · `filter_use` · `day_change` · `schedule_view` · `external_link_click`
-
-</details>
+| **측정** | Vercel Web Analytics · Speed Insights |
 
 <br/>
 
