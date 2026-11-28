@@ -1,4 +1,4 @@
-﻿<p align="center">
+<p align="center">
   <img src="docs/images/cover.webp" alt="靑月宴 청월연" width="100%">
 </p>
 
