@@ -1,4 +1,4 @@
-<p align="center">
+﻿<p align="center">
   <img src="docs/images/cover.webp" alt="靑月宴 청월연" width="100%">
 </p>
 
@@ -17,7 +17,7 @@
 
 ## 배포 결과
 
-<p align="center"><img src="docs/images/stats.webp" alt="축제 이틀간 방문자 2,000명 이상, 실측 506명, 페이지뷰 791회, 에브리타임 스크랩 340" width="100%"></p>
+<p align="center"><img src="docs/images/deploy-result.webp" alt="축제 이틀간 방문자 2,000명 이상, 실측 506명, 페이지뷰 791회, 에브리타임 스크랩 340" width="100%"></p>
 
 축제 전날 밤 에브리타임에 공개해 핫게시판과 메인에 올랐고, 축제 이틀 동안 학생들이 현장에서 사용했습니다.
 
